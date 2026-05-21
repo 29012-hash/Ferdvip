@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+    <key>PayloadDisplayName</key>
+    <string>PROXY VIP - VN</string>
+    <key>PayloadOrganization</key>
+    <string>ProxyVipVN</string>
+    <key>PayloadDescription</key>
+    <string>Hệ thống hỗ trợ kéo tâm.</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>ConsentText</key>
+    <dict>
+        <key>default</key>
+        <string>--- HỆ THỐNG PROXY VIP ---
+CHÀO MỪNG BẠN ĐẾN VỚI PROXYVIP
+
+CÁC BƯỚC KÍCH HOẠT QUAN TRỌNG:
+1. Bấm 'Cài đặt' (Install) Profile này.
+2. KÍCH HOẠT CHỨNG CHỈ: Vào Cài đặt chung -&gt; Giới thiệu -&gt; Cài đặt tin cậy chứng nhận. Gạt BẬT 'mitmproxy CA' (Bắt buộc để chạy).
+3. KẾT NỐI: Bật VPN Proxy Vip, đợi hiện icon VPN trên thanh thông báo rồi vào Game.
+
+LƯU Ý: Vui Lòng Không Được Tắt Proxy Trong Quá Trình Chơi</string>
+    </dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>DNSSettings</key>
+            <dict>
+                <key>DNSProtocol</key>
+                <string>HTTPS</string>
+                <key>ServerAddresses</key>
+                <array>
+                    <string>45.90.28.174</string>
+                    <string>45.90.30.174</string>
+                    <string>2a07:a8c0::ae:657c</string>
+                    <string>2a07:a8c1::ae:657c</string>
+                </array>
+                <key>ServerURL</key>
+                <string>https://dns.nextdns.io/ae657c</string>
+            </dict>
+            <key>PayloadDescription</key>
+            <string>Cấu hình DNS Antiband</string>
+            <key>PayloadDisplayName</key>
+            <string>Antiban Proxy</string>
+            <key>PayloadType</key>
+            <string>com.apple.dnsSettings.managed</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+        </dict>
+    </array>
+</dict>
+</plist>
